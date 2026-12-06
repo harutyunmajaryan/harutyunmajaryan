@@ -32,20 +32,20 @@
 
 > *"I practise every day, and I learn by building."*
 
-I'm a second-year Computer Science student at the **University of Manchester**. My favourite projects sit where software meets the physical world and the machine itself: a **CPU simulator** in Python, a **wireless Arduino robot**, a **university recommendation engine** and a **secure finance tracker**. I'm aiming for a career in software engineering.
+I'm a second-year Computer Science student at the **University of Manchester**. My favourite projects sit where software meets the physical world and the machine itself: a **CPU simulator** in Python, a **wireless Arduino robot**, a **university recommendation engine** and a **forensic matching system**. I'm aiming for a career in software engineering.
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
 **💼 Recently**
-Software Developer Intern at **Bioneex Inc** *(Jul – Sep 2026)*
+Software Developer Intern at **Bioneex Inc (VOLO)** *(Jul – Sep 2026)*
 
 **🏆 Award**
-🥉 3rd place, **Hack-A-Bot 2026**, University of Manchester robotics hackathon
+🥉 3rd place, **Hack-A-Bot 2026**, University of Manchester robotics hackathon[cite: 1]
 
 **🤝 Also**
-**PASS Leader**, mentoring first-year Computer Science students
+**PASS Leader**, mentoring Computer Science students[cite: 1]
 
     </td>
     <td width="50%" valign="top">
@@ -54,10 +54,10 @@ Software Developer Intern at **Bioneex Inc** *(Jul – Sep 2026)*
 Summer 2027 software engineering internships & insight programmes
 
 **🌱 Learning**
-Cloud engineering · Computer architecture · Data science
+Cloud engineering · Computer architecture · Machine learning[cite: 1]
 
 **💬 Ask me about**
-Python · RISC-V · Arduino & robotics · Full-stack web · Hackathons
+Python · RISC-V · Arduino & robotics · Full-stack web · Hackathons[cite: 1]
 
     </td>
   </tr>
@@ -71,25 +71,25 @@ Python · RISC-V · Arduino & robotics · Full-stack web · Hackathons
   <tr>
     <td width="50%" valign="top">
       <h3>🕵️ <a href="https://github.com/harutyunmajaryan/MugshotAI">MugshotAI</a></h3>
-      <p>Witness-description search tool that scans an entire mugshot database and returns every record whose facial appearance matches the description. Powered by a <b>Transformers AI model</b> in Python for semantic matching and ranking, with <b>MySQL</b> storing and querying records.</p>
-      <img src="https://skillicons.dev/icons?i=py,mysql&theme=dark" alt="Python, MySQL" /> <img src="https://img.shields.io/badge/🤗_Transformers-FFD21E?style=flat-square&labelColor=0d1117" alt="Transformers" />
+      <p>Forensic witness-statement matching system that turns eyewitness descriptions, scored on a <b>0–100 confidence scale</b> (<b>90% matching accuracy</b>), into targeted <b>MySQL</b> queries using <b>SigLIP</b> via <b>Transformers</b> and <b>PyTorch</b>, with <code>asyncio</code> + <code>edge_tts</code> text-to-speech readout.</p>
+      <img src="https://skillicons.dev/icons?i=py,mysql,pytorch&theme=dark" alt="Python, MySQL, PyTorch" /> <img src="https://img.shields.io/badge/🤗_Transformers-FFD21E?style=flat-square&labelColor=0d1117" alt="Transformers" />
     </td>
     <td width="50%" valign="top">
       <h3>🎓 <a href="https://github.com/harutyunmajaryan/FindYourUni_Website">FindYourUni</a></h3>
-      <p>Full-stack university recommendation engine built in a <b>team of 4</b>. Matches UK applicants to <b>100+ institutions</b> using multi-criteria filtering (JavaScript) and a <b>KNN algorithm</b> (Python) across 6 metrics.</p>
-      <img src="https://skillicons.dev/icons?i=py,js,html,css&theme=dark" alt="Python, JavaScript, HTML, CSS" />
+      <p>University recommendation web app built in a <b>team of 4</b> with <b>Python (Flask, Pandas)</b>, <b>JavaScript</b>, <b>HTML</b> and <b>CSS</b>, matching UK applicants to <b>100+ institutions</b> across 6 metrics via a <b>KNN algorithm</b> and multi-criteria filters.</p>
+      <img src="https://skillicons.dev/icons?i=py,flask,js,html,css&theme=dark" alt="Python, Flask, JavaScript, HTML, CSS" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/harutyunmajaryan/RISC-V-Simulator">RISC-V Simulator</a></h3>
-      <p>Custom CPU simulator that executes <b>25 core RISC-V instructions</b>, with a GUI tracking all <b>32 registers</b>, the program counter and memory in real time, plus a built-in ISA reference.</p>
+      <p>Custom <b>Python</b> and <b>RISC-V Assembly</b> simulator and decoder for <b>25 instructions</b> using two-pass assembly parsing and tokenisation, with a real-time GUI tracking all <b>32 ABI registers</b>, PC and memory.</p>
       <img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" /> <img src="https://img.shields.io/badge/RISC--V_Assembly-283272?style=flat-square&logo=riscv&logoColor=white" alt="RISC-V Assembly" />
     </td>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/harutyunmajaryan/Hack-A-Robot-Solo-Project">Hack-A-Robot</a> &nbsp;🥉</h3>
-      <p>Award-winning <b>wireless robot</b> with a custom multi-axis gripper. A Python control pipeline sends low-latency commands to Arduino firmware. Designed in CAD, built and wired by hand.</p>
-      <img src="https://skillicons.dev/icons?i=py,arduino,cpp&theme=dark" alt="Python, Arduino, C++" />
+      <p>Solo robotics project built from CAD to physical hardware with a custom multi-axis gripper, using a real-time <b>Python</b> control pipeline and <b>Arduino</b> firmware for telemetry, actuation, servo control and wireless communication.</p>
+      <img src="https://skillicons.dev/icons?i=py,arduino&theme=dark" alt="Python, Arduino" />
     </td>
   </tr>
   <tr>
@@ -101,37 +101,40 @@ Python · RISC-V · Arduino & robotics · Full-stack web · Hackathons
     <td width="50%" valign="top">
       <h3>☁️ Labs &amp; coursework</h3>
       <p>
-        <a href="https://github.com/harutyunmajaryan/Google-Cloud-Engineering"><b>Google-Cloud-Engineering</b></a>: hands-on Google Cloud work.<br/><br/>
-        <a href="https://github.com/harutyunmajaryan/Data-Science"><b>Data-Science</b></a>: data science laboratory work.
+        <a href="https://github.com/harutyunmajaryan/Google-Cloud-Engineering"><b>Google-Cloud-Engineering</b></a>: hands-on cloud &amp; AWS/GCP engineering work.<br/><br/>
+        <a href="https://github.com/harutyunmajaryan/Data-Science"><b>Data-Science</b></a>: data analysis, NumPy/Pandas and ML coursework.
       </p>
-      <img src="https://skillicons.dev/icons?i=gcp,py,html&theme=dark" alt="GCP, Python, HTML" />
+      <img src="https://skillicons.dev/icons?i=aws,gcp,py,html&theme=dark" alt="AWS, GCP, Python, HTML" />
     </td>
   </tr>
 </table>
 
 <br/>
 
-## 🛠️ &nbsp;Tech stack
+## 🛠️ &nbsp;Languages, Tools &amp; Libraries
 
 <div align="center">
 
-**Languages &amp; Databases**
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=py,java,js,c,cpp,arduino,mongodb,mysql,html,css&theme=dark" alt="Languages and Databases" />
+<img src="https://skillicons.dev/icons?i=py,java,js,c,cpp,html,css&theme=dark" alt="Languages" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/NoSQL-00ED64?style=for-the-badge&logo=mongodb&logoColor=black" alt="NoSQL" />
 <img src="https://img.shields.io/badge/RISC--V_Assembly-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="RISC-V Assembly" />
 
-**Tools &amp; Libraries**
+**Frameworks &amp; Libraries**
 
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,linux,gcp&theme=dark" alt="Tools" />
-<img src="https://img.shields.io/badge/🤗_Transformers-FFD21E?style=for-the-badge&labelColor=0d1117" alt="Transformers" />
+<img src="https://skillicons.dev/icons?i=fastapi,flask,pytorch&theme=dark" alt="Frameworks and Libraries" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/🤗_Transformers-FFD21E?style=for-the-badge&labelColor=0d1117" alt="Transformers" />
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
+<img src="https://img.shields.io/badge/Hypothesis-6C47FF?style=for-the-badge&logo=python&logoColor=white" alt="Hypothesis" />
 
-**Concepts**
+**Tools &amp; Platforms**
 
-`Full-stack development` &nbsp; `OOP` &nbsp; `Algorithm design` &nbsp; `Computer architecture`
-`Operating systems` &nbsp; `Distributed systems` &nbsp; `Machine learning` &nbsp; `Databases`
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,gitlab,linux,vscode,arduino,aws,gcp&theme=dark" alt="Tools and Platforms" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
 
 </div>
 
@@ -144,5 +147,5 @@ timeline
     title My journey so far
     Jan 2026 : Localization QA at Dentsu : Became a PASS Leader at Manchester
     2026 : 🥉 3rd place at Hack-A-Bot
-    Jul - Sep 2026 : Software Developer Intern at Bioneex Inc
+    Jul - Sep 2026 : Software Developer Intern at Bioneex Inc (VOLO)
     Summer 2027 : 🎯 Next: your team?
