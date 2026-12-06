@@ -71,8 +71,8 @@ Python · RISC-V · Arduino & robotics · Full-stack web · Hackathons
   <tr>
     <td width="50%" valign="top">
       <h3>🕵️ <a href="https://github.com/harutyunmajaryan/MugshotAI">MugshotAI</a></h3>
-      <p>Witness-description search tool that scans an entire mugshot database and returns every record whose facial appearance matches the description. Python handles description processing and match ranking; database queries store and retrieve records.</p>
-      <img src="https://skillicons.dev/icons?i=py,mongodb,mysql&theme=dark" alt="Python, MongoDB, MySQL" />
+      <p>Witness-description search tool that scans an entire mugshot database and returns every record whose facial appearance matches the description. Powered by a <b>Transformers AI model</b> in Python for semantic matching and ranking, with <b>MySQL</b> storing and querying records.</p>
+      <img src="https://skillicons.dev/icons?i=py,mysql&theme=dark" alt="Python, MySQL" /> <img src="https://img.shields.io/badge/🤗_Transformers-FFD21E?style=flat-square&labelColor=0d1117" alt="Transformers" />
     </td>
     <td width="50%" valign="top">
       <h3>🎓 <a href="https://github.com/harutyunmajaryan/FindYourUni_Website">FindYourUni</a></h3>
@@ -115,14 +115,15 @@ Python · RISC-V · Arduino & robotics · Full-stack web · Hackathons
 
 <div align="center">
 
-**Languages**
+**Languages &amp; Databases**
 
-<img src="https://skillicons.dev/icons?i=py,java,js,c,cpp,arduino,html,css&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=py,java,js,c,cpp,arduino,mongodb,mysql,html,css&theme=dark" alt="Languages and Databases" />
 <img src="https://img.shields.io/badge/RISC--V_Assembly-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="RISC-V Assembly" />
 
-**Databases &amp; Tools**
+**Tools &amp; Libraries**
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,gitlab,vscode,linux,gcp&theme=dark" alt="Databases and Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,linux,gcp&theme=dark" alt="Tools" />
+<img src="https://img.shields.io/badge/🤗_Transformers-FFD21E?style=for-the-badge&labelColor=0d1117" alt="Transformers" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
