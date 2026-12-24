@@ -2,7 +2,7 @@
 
 <img src="header.svg" alt="Harutyun Majaryan, Computer Science student" width="100%">
 
-<a href="https://linkedin.com/in/harutyun-majaryan"><img src="https://skillicons.dev/icons?i=linkedin" height="28" alt="LinkedIn"></a> <a href="https://github.com/harutyunmajaryan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a> <a href="mailto:majaryanharutyun@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://linkedin.com/in/harutyun-majaryan"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"></a> <a href="https://github.com/harutyunmajaryan"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"></a> <a href="mailto:majaryanharutyun@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email"></a>
 
 📍 Manchester, UK
 
@@ -18,7 +18,7 @@ I’m a driven Computer Science student committed to continuous improvement acro
 
 <img src="https://skillicons.dev/icons?i=py,java,js,cpp,html,css,fastapi,flask,pytorch,mysql,mongodb,git,github,gitlab,linux,vscode,arduino,aws&perline=9" alt="Python, Java, JavaScript, C++, HTML, CSS, FastAPI, Flask, PyTorch, MySQL, MongoDB, Git, GitHub, GitLab, Linux, VS Code, Arduino, AWS">
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Hugging%20Face%20Transformers-B8860B?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face Transformers"> <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"> <img src="https://img.shields.io/badge/Hypothesis-5C4EE5?style=for-the-badge&logo=python&logoColor=white" alt="Hypothesis"> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"> <img src="https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="RISC--V"> <img src="https://img.shields.io/badge/SQL%20%2F%20NoSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL %2F NoSQL">
+<img src="https://img.shields.io/badge/-150458?style=for-the-badge&logo=pandas&logoColor=white&logoSize=auto" height="48" alt="Pandas" title="Pandas"> <img src="https://img.shields.io/badge/-013243?style=for-the-badge&logo=numpy&logoColor=white&logoSize=auto" height="48" alt="NumPy" title="NumPy"> <img src="https://img.shields.io/badge/-B8860B?style=for-the-badge&logo=huggingface&logoColor=white&logoSize=auto" height="48" alt="Hugging Face Transformers" title="Hugging Face Transformers"> <img src="https://img.shields.io/badge/-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white&logoSize=auto" height="48" alt="Pytest" title="Pytest">  <img src="https://img.shields.io/badge/-F37626?style=for-the-badge&logo=jupyter&logoColor=white&logoSize=auto" height="48" alt="Jupyter" title="Jupyter"> <img src="https://img.shields.io/badge/-283272?style=for-the-badge&logo=riscv&logoColor=white&logoSize=auto" height="48" alt="RISC--V" title="RISC--V"> 
 
 </div>
 
@@ -28,17 +28,17 @@ I’m a driven Computer Science student committed to continuous improvement acro
 <tr>
 <td width="50%" valign="top">
 <h3>🔍 MugshotAI</h3>
-<p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="PyTorch" title="PyTorch"> <img src="https://img.shields.io/badge/SigLIP-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="SigLIP"> <img src="https://img.shields.io/badge/Hugging%20Face%20Transformers-B8860B?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face Transformers"> <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" title="MySQL"> <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"> <img src="https://img.shields.io/badge/Hypothesis-5C4EE5?style=for-the-badge&logo=python&logoColor=white" alt="Hypothesis"></p>
+<p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="PyTorch" title="PyTorch">  <img src="https://img.shields.io/badge/-B8860B?style=for-the-badge&logo=huggingface&logoColor=white&logoSize=auto" height="48" alt="Hugging Face Transformers" title="Hugging Face Transformers"> <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" title="MySQL"> <img src="https://img.shields.io/badge/-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white&logoSize=auto" height="48" alt="Pytest" title="Pytest"> </p>
 <ul>
-<li>AI-powered facial attribute search</li>
+<li>AI-powered facial attribute search using SigLIP</li>
 <li>Voice interface for natural-language database queries</li>
 <li>Probabilistic attribute classification with spoken responses</li>
-<li>85% matching accuracy</li>
+<li>85% matching accuracy, tested with Pytest and Hypothesis</li>
 </ul>
 </td>
 <td width="50%" valign="top">
 <h3>🎓 FindYourUni</h3>
-<p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=flask" width="48" height="48" alt="Flask" title="Flask"> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript"> <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" title="HTML"> <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" title="CSS"></p>
+<p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=flask" width="48" height="48" alt="Flask" title="Flask"> <img src="https://img.shields.io/badge/-150458?style=for-the-badge&logo=pandas&logoColor=white&logoSize=auto" height="48" alt="Pandas" title="Pandas"> <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript"> <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" title="HTML"> <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" title="CSS"></p>
 <ul>
 <li>University recommender built in a team of 5</li>
 <li>KNN matching on personal preferences</li>
@@ -49,7 +49,7 @@ I’m a driven Computer Science student committed to continuous improvement acro
 <tr>
 <td width="50%" valign="top">
 <h3>🖥️ RISC-V Simulator</h3>
-<p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="RISC--V"></p>
+<p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://img.shields.io/badge/-283272?style=for-the-badge&logo=riscv&logoColor=white&logoSize=auto" height="48" alt="RISC--V" title="RISC--V"></p>
 <ul>
 <li>Simulates and decodes 25 instructions</li>
 <li>Two-pass assembly parsing</li>
@@ -60,10 +60,10 @@ I’m a driven Computer Science student committed to continuous improvement acro
 </td>
 <td width="50%" valign="top">
 <h3>🤖 Hack-A-Bot 2026</h3>
-<p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=arduino" width="48" height="48" alt="Arduino" title="Arduino"> <img src="https://img.shields.io/badge/CAD-555555?style=for-the-badge" alt="CAD"></p>
+<p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=arduino" width="48" height="48" alt="Arduino" title="Arduino"> </p>
 <ul>
 <li>3rd of 150 participants, solo entry</li>
-<li>Wireless robot with a custom multi-axis gripper</li>
+<li>Wireless robot with a custom multi-axis gripper, designed in CAD</li>
 <li>Real-time control pipeline and custom circuitry</li>
 </ul>
 </td>
