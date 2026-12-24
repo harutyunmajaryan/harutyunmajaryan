@@ -40,10 +40,10 @@ I’m a driven Computer Science student committed to continuous improvement acro
 <h3>🔍 MugshotAI</h3>
 <p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="PyTorch" title="PyTorch">  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" height="48" alt="Hugging Face Transformers" title="Hugging Face Transformers"> <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" title="MySQL"> <img src="https://cdn.simpleicons.org/pytest/0A9EDC" width="48" height="48" alt="Pytest" title="Pytest"> </p>
 <ul>
-<li>AI-powered facial attribute search using SigLIP</li>
-<li>Voice interface for natural-language database queries</li>
-<li>Probabilistic attribute classification with spoken responses</li>
-<li>85% matching accuracy, tested with Pytest and Hypothesis</li>
+<li>Developed an ML-powered facial attribute search system using PyTorch and Hugging Face Transformers (SigLIP) to analyse and classify facial features from candidate images.</li>
+<li>Implemented probabilistic feature classification, converting individual attribute confidence scores into binary feature vectors and aggregating matches through configurable thresholds to identify potential candidates.</li>
+<li>Integrated an AI-powered voice interface enabling natural-language MySQL queries and retrieval of matched individuals’ records, with spoken responses.</li>
+<li>Achieved 85% matching accuracy through iterative threshold calibration and systematic input-space testing using Pytest and Hypothesis.</li>
 </ul>
 </td>
 <td width="50%" valign="top">
