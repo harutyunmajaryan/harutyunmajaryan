@@ -1,3 +1,5 @@
+![Harutyun Majaryan, Computer Science student](header.svg)
+
 # Hi, I’m Harutyun 👋
 
 I’m a Computer Science student at **The University of Manchester** (BSc, 2025–2028). I like learning by building, from machine learning and web apps to simulators and robots.
@@ -7,21 +9,48 @@ I’m a Computer Science student at **The University of Manchester** (BSc, 2025�
 
 ## 🚀 Featured projects
 
-### 🔍 MugshotAI
-AI-powered facial attribute search with a natural-language voice interface for querying records. Reached 85% matching accuracy through threshold calibration and testing with Pytest and Hypothesis.
-`Python` `PyTorch` `SigLIP` `Transformers` `MySQL`
-
-### 🎓 FindYourUni
-A university recommendation web app, built in a team of 5, using KNN to match preferences against 100+ UK universities and 3,000+ courses.
-`Python` `Flask` `Pandas` `JavaScript` `HTML/CSS`
-
-### 🖥️ RISC-V Simulator
-A simulator and decoder for 25 instructions, with a GUI that tracks registers, the program counter and memory in real time.
-`Python` `RISC-V Assembly`
-
-### 🤖 Hack-A-Bot 2026: 3rd place 🥉
-A solo-built wireless robot with a custom multi-axis gripper, taken from CAD to hardware, with a real-time Python control pipeline. Placed 3rd out of 150 participants.
-`Python` `Arduino` `CAD` `Electronics`
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🔍 MugshotAI</h3>
+<p><code>Python</code> <code>PyTorch</code> <code>SigLIP</code> <code>Transformers</code> <code>MySQL</code> <code>Pytest</code> <code>Hypothesis</code></p>
+<ul>
+<li>AI-powered facial attribute search</li>
+<li>Voice interface for natural-language database queries</li>
+<li>85% matching accuracy</li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>🎓 FindYourUni</h3>
+<p><code>Python</code> <code>Flask</code> <code>Pandas</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code></p>
+<ul>
+<li>University recommender built in a team of 5</li>
+<li>KNN matching on personal preferences</li>
+<li>100+ UK universities and 3,000+ courses</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🖥️ RISC-V Simulator</h3>
+<p><code>Python</code> <code>RISC-V Assembly</code></p>
+<ul>
+<li>Simulates and decodes 25 instructions</li>
+<li>Two-pass assembly parsing</li>
+<li>Live GUI for registers, program counter and memory</li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>🤖 Hack-A-Bot 2026</h3>
+<p><code>Python</code> <code>Arduino</code> <code>CAD</code></p>
+<ul>
+<li>3rd of 150 participants, solo entry</li>
+<li>Wireless robot with a custom multi-axis gripper</li>
+<li>Real-time control pipeline and custom circuitry</li>
+</ul>
+</td>
+</tr>
+</table>
 
 ## 💼 Experience
 
