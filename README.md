@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&height=80&lines=Harutyun+Majaryan;Computer+Science+student;" alt="Harutyun Majaryan, Computer Science student">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&pause=800&color=58A6FF&center=true&vCenter=true&width=800&height=80&lines=Harutyun+Majaryan;Computer+Science+student;" alt="Harutyun Majaryan, Computer Science student">
 
 <a href="https://linkedin.com/in/harutyun-majaryan"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"></a> <a href="https://github.com/harutyunmajaryan"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"></a> <a href="mailto:majaryanharutyun@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email"></a>
 
