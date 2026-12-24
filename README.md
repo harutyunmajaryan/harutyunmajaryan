@@ -4,7 +4,9 @@
 
 <a href="https://linkedin.com/in/harutyun-majaryan"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"></a> <a href="https://github.com/harutyunmajaryan"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"></a> <a href="mailto:majaryanharutyun@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email"></a>
 
-📍 Manchester, UK
+📍 The University of Manchester
+
+
 
 </div>
 
