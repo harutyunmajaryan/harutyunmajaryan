@@ -48,13 +48,10 @@ Software Developer Intern at **Bioneex Inc (VOLO)** *(Jul – Sep 2026)*
 **PASS Leader**, mentoring Computer Science students
 
 **🎯 Looking for**
-Summer 2027 software engineering internships & insight programmes
+Summer 2027 software & AI engineering internships & insight programmes
 
 **🌱 Learning**
 Cloud engineering · Computer architecture · Machine learning
-
-**💬 Ask me about**
-Python · RISC-V · Arduino & robotics · Full-stack web · Hackathons
 
   </tr>
 </table>
@@ -136,7 +133,7 @@ Python · RISC-V · Arduino & robotics · Full-stack web · Hackathons
 
 <br/>
 
-## 💼 &nbsp;Experience
+## 💼 Experience
 
 ```mermaid
 timeline
