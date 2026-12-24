@@ -50,9 +50,10 @@ I’m a driven Computer Science student committed to continuous improvement acro
 <h3>🎓 FindYourUni</h3>
 <p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=flask" width="48" height="48" alt="Flask" title="Flask"> <img src="https://cdn.simpleicons.org/pandas/E70488" width="48" height="48" alt="Pandas" title="Pandas"> <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript"> <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" title="HTML"> <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" title="CSS"></p>
 <ul>
-<li>University recommender built in a team of 5</li>
-<li>KNN matching on personal preferences</li>
-<li>100+ UK universities and 3,000+ courses</li>
+<li>Developed a KNN recommendation algorithm to identify best-fft UK universities based on individual preferences and
+multiple selection criteria</li>
+<li>• Processed and structured datasets covering 100+ UK universities and 3,000+ courses, enabling personalised recom-mendations
+across a large range of academic options</li>
 </ul>
 </td>
 </tr>
