@@ -16,9 +16,17 @@ I’m a driven Computer Science student committed to continuous improvement acro
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,java,js,cpp,html,css,fastapi,flask,pytorch,mysql,mongodb,git,github,gitlab,linux,vscode,arduino,aws&perline=9" alt="Python, Java, JavaScript, C++, HTML, CSS, FastAPI, Flask, PyTorch, MySQL, MongoDB, Git, GitHub, GitLab, Linux, VS Code, Arduino, AWS">
+### Languages
 
-<img src="https://cdn.simpleicons.org/pandas/E70488" width="48" height="48" alt="Pandas" title="Pandas"> <img src="https://cdn.simpleicons.org/numpy/4DABCF" width="48" height="48" alt="NumPy" title="NumPy"> <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" height="48" alt="Hugging Face Transformers" title="Hugging Face Transformers"> <img src="https://cdn.simpleicons.org/pytest/0A9EDC" width="48" height="48" alt="Pytest" title="Pytest">  <img src="https://cdn.simpleicons.org/jupyter/F37626" width="48" height="48" alt="Jupyter" title="Jupyter"> <img src="https://cdn.simpleicons.org/riscv/F9A825" width="48" height="48" alt="RISC-V" title="RISC-V"> 
+<img src="https://skillicons.dev/icons?i=py,java,js,cpp,html,css" height="48" alt="Python, Java, JavaScript, C++, HTML, CSS"> <img src="https://cdn.simpleicons.org/riscv/F9A825" width="48" height="48" alt="RISC-V" title="RISC-V">
+
+### Frameworks &amp; Libraries
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,pytorch" height="48" alt="FastAPI, Flask, PyTorch"> <img src="https://cdn.simpleicons.org/pandas/E70488" width="48" height="48" alt="Pandas" title="Pandas"> <img src="https://cdn.simpleicons.org/numpy/4DABCF" width="48" height="48" alt="NumPy" title="NumPy"> <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" height="48" alt="Hugging Face Transformers" title="Hugging Face Transformers"> <img src="https://cdn.simpleicons.org/pytest/0A9EDC" width="48" height="48" alt="Pytest" title="Pytest">
+
+### Tools &amp; Databases
+
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,linux,vscode,arduino,aws,mysql,mongodb" height="48" alt="Git, GitHub, GitLab, Linux, VS Code, Arduino, AWS, MySQL, MongoDB"> <img src="https://cdn.simpleicons.org/jupyter/F37626" width="48" height="48" alt="Jupyter" title="Jupyter">
 
 </div>
 
