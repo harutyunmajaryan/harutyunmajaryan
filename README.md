@@ -1,11 +1,26 @@
-![Harutyun Majaryan, Computer Science student](header.svg)
+<div align="center">
 
-# Hi, I’m Harutyun 👋
+<img src="header.svg" alt="Harutyun Majaryan, Computer Science student" width="100%">
 
-I’m a Computer Science student at **The University of Manchester** (BSc, 2025–2028). I like learning by building, from machine learning and web apps to simulators and robots.
+<a href="https://linkedin.com/in/harutyun-majaryan"><img src="https://skillicons.dev/icons?i=linkedin" height="28" alt="LinkedIn"></a> <a href="https://github.com/harutyunmajaryan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a> <a href="mailto:majaryanharutyun@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://linkedin.com/in/harutyun-majaryan)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:majaryanharutyun@gmail.com)
+📍 Manchester, UK
+
+</div>
+
+## 👨‍💻 About me
+
+I’m a driven Computer Science student committed to continuous improvement across the full software engineering lifecycle. I practise daily, learn new technologies through real project work, and want to bring a strong work ethic to real-world engineering problems.
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,java,js,cpp,html,css,fastapi,flask,pytorch,mysql,mongodb,git,github,gitlab,linux,vscode,arduino,aws&perline=9" alt="Python, Java, JavaScript, C++, HTML, CSS, FastAPI, Flask, PyTorch, MySQL, MongoDB, Git, GitHub, GitLab, Linux, VS Code, Arduino, AWS">
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Hugging%20Face%20Transformers-B8860B?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face Transformers"> <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"> <img src="https://img.shields.io/badge/Hypothesis-5C4EE5?style=for-the-badge&logo=python&logoColor=white" alt="Hypothesis"> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"> <img src="https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="RISC--V"> <img src="https://img.shields.io/badge/SQL%20%2F%20NoSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL %2F NoSQL">
+
+</div>
 
 ## 🚀 Featured projects
 
@@ -17,6 +32,7 @@ I’m a Computer Science student at **The University of Manchester** (BSc, 2025�
 <ul>
 <li>AI-powered facial attribute search</li>
 <li>Voice interface for natural-language database queries</li>
+<li>Probabilistic attribute classification with spoken responses</li>
 <li>85% matching accuracy</li>
 </ul>
 </td>
@@ -37,7 +53,9 @@ I’m a Computer Science student at **The University of Manchester** (BSc, 2025�
 <ul>
 <li>Simulates and decodes 25 instructions</li>
 <li>Two-pass assembly parsing</li>
-<li>Live GUI for registers, program counter and memory</li>
+<li>Live GUI for all 32 registers, program counter and memory, plus an ISA reference</li>
+<li>All test programs passing</li>
+<li>Scoped a hash-map refactor to take label lookup from O(n²) to O(n)</li>
 </ul>
 </td>
 <td width="50%" valign="top">
@@ -54,21 +72,39 @@ I’m a Computer Science student at **The University of Manchester** (BSc, 2025�
 
 ## 💼 Experience
 
-- **Software Developer Intern, Bioneex Inc (VOLO)**, Yerevan, Jul–Sep 2026: backend services, SQL automation and desktop GUIs for lab testing equipment.
-- **PASS Leader, University of Manchester**, Sep 2026–present: leading weekly study sessions for 20 students.
+### Software Developer Intern · Bioneex Inc (VOLO)
+*Jul – Sep 2026 · Yerevan, Armenia*
+- Developed backend services and automated SQL scripts to integrate lab instruments for biological data ingestion
+- Built desktop GUIs for automated testing equipment, enabling real-time sample analysis for lab technicians
 
-## 🛠️ Tech stack
+### PASS Leader · The University of Manchester
+*Sep 2026 – present*
+- Lead weekly study sessions for 20 students, contributing to a 30% increase in cohort grades
+- Introduce evidence-based study strategies and discussions on AI trends and broader tech
 
-**Languages:** Python, Java, JavaScript, C++, SQL, RISC-V Assembly, HTML, CSS
-**Libraries and frameworks:** FastAPI, Flask, PyTorch, Transformers, Pandas, NumPy, Pytest, Hypothesis
-**Databases:** MySQL, MongoDB
-**Tools:** Git, GitHub, GitLab, Linux, AWS, Arduino, Jupyter, VS Code
+## 🎓 Education
+
+**The University of Manchester**: BSc (Hons) Computer Science, 2025–2028 · First-year result: 2:1
+
+<details>
+<summary>📚 Modules</summary>
+
+Computer Architecture · Discrete Maths · Data Science · Operating Systems · Fundamentals of Computation · Computer Engineering · Software Engineering · Programming Languages & Paradigms · Algorithms & Data Structures · Database Systems · Logic & Modelling · Microcontrollers · Intro to AI · Machine Learning · Distributed Systems
+
+</details>
+
+**INTO Manchester**: International Foundation Programme, Engineering, 2024–2025 · Maths A*, Further Maths A*, Physics A
 
 ## 🏆 Awards
 
-- 🥇 1st Place, School Research Competition (the golden ratio and its applications)
+- 🥇 1st Place, School Research Competition: independent research on the golden ratio and its real-world applications
 - 🥈 Silver Medal, WSMC Math & Science Olympiad (3000+ participants)
+- 🥉 3rd of 150 STEM students, Hack-A-Bot 2026 (solo entry)
+
+## 🤝 Soft skills
+
+Problem-solving · Analytical thinking · Communication · Teamwork · Leadership · Adaptability
 
 ## 🌍 Languages
 
-Armenian (native), English (fluent), Russian (intermediate)
+Armenian (native) · English (fluent) · Russian (intermediate)
