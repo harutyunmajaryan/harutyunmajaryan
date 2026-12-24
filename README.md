@@ -42,19 +42,19 @@ I'm a second-year Computer Science student at the **University of Manchester**. 
 Software Developer Intern at **Bioneex Inc (VOLO)** *(Jul – Sep 2026)*
 
 **🏆 Award**
-🥉 3rd place, **Hack-A-Bot 2026**, University of Manchester robotics hackathon[cite: 1]
+🥉 3rd place, **Hack-A-Bot 2026**, University of Manchester robotics hackathon
 
 **🤝 Also**
-**PASS Leader**, mentoring Computer Science students[cite: 1]
+**PASS Leader**, mentoring Computer Science students
 
 **🎯 Looking for**
 Summer 2027 software engineering internships & insight programmes
 
 **🌱 Learning**
-Cloud engineering · Computer architecture · Machine learning[cite: 1]
+Cloud engineering · Computer architecture · Machine learning
 
 **💬 Ask me about**
-Python · RISC-V · Arduino & robotics · Full-stack web · Hackathons[cite: 1]
+Python · RISC-V · Arduino & robotics · Full-stack web · Hackathons
 
   </tr>
 </table>
