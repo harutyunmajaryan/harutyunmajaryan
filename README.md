@@ -28,7 +28,7 @@ I’m a driven Computer Science student committed to continuous improvement acro
 <tr>
 <td width="50%" valign="top">
 <h3>🔍 MugshotAI</h3>
-<p><code>Python</code> <code>PyTorch</code> <code>SigLIP</code> <code>Transformers</code> <code>MySQL</code> <code>Pytest</code> <code>Hypothesis</code></p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/SigLIP-4285F4?style=flat-square&logo=google&logoColor=white" alt="SigLIP"> <img src="https://img.shields.io/badge/Transformers-B8860B?style=flat-square&logo=huggingface&logoColor=white" alt="Transformers"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"> <img src="https://img.shields.io/badge/Hypothesis-5C4EE5?style=flat-square" alt="Hypothesis"></p>
 <ul>
 <li>AI-powered facial attribute search</li>
 <li>Voice interface for natural-language database queries</li>
@@ -38,7 +38,7 @@ I’m a driven Computer Science student committed to continuous improvement acro
 </td>
 <td width="50%" valign="top">
 <h3>🎓 FindYourUni</h3>
-<p><code>Python</code> <code>Flask</code> <code>Pandas</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code></p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/JavaScript-B59F00?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS"></p>
 <ul>
 <li>University recommender built in a team of 5</li>
 <li>KNN matching on personal preferences</li>
@@ -49,7 +49,7 @@ I’m a driven Computer Science student committed to continuous improvement acro
 <tr>
 <td width="50%" valign="top">
 <h3>🖥️ RISC-V Simulator</h3>
-<p><code>Python</code> <code>RISC-V Assembly</code></p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/RISC--V%20Assembly-283272?style=flat-square&logo=riscv&logoColor=white" alt="RISC-V Assembly"></p>
 <ul>
 <li>Simulates and decodes 25 instructions</li>
 <li>Two-pass assembly parsing</li>
@@ -60,7 +60,7 @@ I’m a driven Computer Science student committed to continuous improvement acro
 </td>
 <td width="50%" valign="top">
 <h3>🤖 Hack-A-Bot 2026</h3>
-<p><code>Python</code> <code>Arduino</code> <code>CAD</code></p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"> <img src="https://img.shields.io/badge/CAD-555555?style=flat-square" alt="CAD"></p>
 <ul>
 <li>3rd of 150 participants, solo entry</li>
 <li>Wireless robot with a custom multi-axis gripper</li>
