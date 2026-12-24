@@ -92,12 +92,6 @@ Cloud engineering · Computer architecture · Machine learning
       <img src="https://skillicons.dev/icons?i=java,js,mysql,html,css&theme=dark" alt="Java, JavaScript, MySQL, HTML, CSS" />
     </td>
     <td width="50%" valign="top">
-      <h3>☁️ Labs &amp; coursework</h3>
-      <p>
-        <a href="https://github.com/harutyunmajaryan/Google-Cloud-Engineering"><b>Google-Cloud-Engineering</b></a>: hands-on cloud &amp; AWS/GCP engineering work.<br/><br/>
-        <a href="https://github.com/harutyunmajaryan/Data-Science"><b>Data-Science</b></a>: data analysis, NumPy/Pandas and ML coursework.
-      </p>
-      <img src="https://skillicons.dev/icons?i=aws,gcp,py,html&theme=dark" alt="AWS, GCP, Python, HTML" />
     </td>
   </tr>
 </table>
