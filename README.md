@@ -18,7 +18,7 @@ I’m a driven Computer Science student committed to continuous improvement acro
 
 <img src="https://skillicons.dev/icons?i=py,java,js,cpp,html,css,fastapi,flask,pytorch,mysql,mongodb,git,github,gitlab,linux,vscode,arduino,aws&perline=9" alt="Python, Java, JavaScript, C++, HTML, CSS, FastAPI, Flask, PyTorch, MySQL, MongoDB, Git, GitHub, GitLab, Linux, VS Code, Arduino, AWS">
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=pandas" width="48" height="48" alt="Pandas" title="Pandas"> <img src="https://go-skill-icons.vercel.app/api/icons?i=numpy" width="48" height="48" alt="NumPy" title="NumPy"> <img src="https://go-skill-icons.vercel.app/api/icons?i=huggingface" width="48" height="48" alt="Hugging Face Transformers" title="Hugging Face Transformers"> <img src="https://go-skill-icons.vercel.app/api/icons?i=pytest" width="48" height="48" alt="Pytest" title="Pytest">  <img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter" width="48" height="48" alt="Jupyter" title="Jupyter"> <img src="https://go-skill-icons.vercel.app/api/icons?i=assembly" width="48" height="48" alt="RISC--V" title="RISC--V"> 
+<img src="https://cdn.simpleicons.org/pandas/E70488" width="48" height="48" alt="Pandas" title="Pandas"> <img src="https://cdn.simpleicons.org/numpy/4DABCF" width="48" height="48" alt="NumPy" title="NumPy"> <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" height="48" alt="Hugging Face Transformers" title="Hugging Face Transformers"> <img src="https://cdn.simpleicons.org/pytest/0A9EDC" width="48" height="48" alt="Pytest" title="Pytest">  <img src="https://cdn.simpleicons.org/jupyter/F37626" width="48" height="48" alt="Jupyter" title="Jupyter"> <img src="https://cdn.simpleicons.org/riscv/F9A825" width="48" height="48" alt="RISC-V" title="RISC-V"> 
 
 </div>
 
@@ -28,7 +28,7 @@ I’m a driven Computer Science student committed to continuous improvement acro
 <tr>
 <td width="50%" valign="top">
 <h3>🔍 MugshotAI</h3>
-<p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="PyTorch" title="PyTorch">  <img src="https://go-skill-icons.vercel.app/api/icons?i=huggingface" width="48" height="48" alt="Hugging Face Transformers" title="Hugging Face Transformers"> <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" title="MySQL"> <img src="https://go-skill-icons.vercel.app/api/icons?i=pytest" width="48" height="48" alt="Pytest" title="Pytest"> </p>
+<p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="PyTorch" title="PyTorch">  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" height="48" alt="Hugging Face Transformers" title="Hugging Face Transformers"> <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" title="MySQL"> <img src="https://cdn.simpleicons.org/pytest/0A9EDC" width="48" height="48" alt="Pytest" title="Pytest"> </p>
 <ul>
 <li>AI-powered facial attribute search using SigLIP</li>
 <li>Voice interface for natural-language database queries</li>
@@ -38,7 +38,7 @@ I’m a driven Computer Science student committed to continuous improvement acro
 </td>
 <td width="50%" valign="top">
 <h3>🎓 FindYourUni</h3>
-<p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=flask" width="48" height="48" alt="Flask" title="Flask"> <img src="https://go-skill-icons.vercel.app/api/icons?i=pandas" width="48" height="48" alt="Pandas" title="Pandas"> <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript"> <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" title="HTML"> <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" title="CSS"></p>
+<p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=flask" width="48" height="48" alt="Flask" title="Flask"> <img src="https://cdn.simpleicons.org/pandas/E70488" width="48" height="48" alt="Pandas" title="Pandas"> <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript"> <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" title="HTML"> <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" title="CSS"></p>
 <ul>
 <li>University recommender built in a team of 5</li>
 <li>KNN matching on personal preferences</li>
@@ -49,7 +49,7 @@ I’m a driven Computer Science student committed to continuous improvement acro
 <tr>
 <td width="50%" valign="top">
 <h3>🖥️ RISC-V Simulator</h3>
-<p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://go-skill-icons.vercel.app/api/icons?i=assembly" width="48" height="48" alt="RISC--V" title="RISC--V"></p>
+<p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://cdn.simpleicons.org/riscv/F9A825" width="48" height="48" alt="RISC-V" title="RISC-V"></p>
 <ul>
 <li>Simulates and decodes 25 instructions</li>
 <li>Two-pass assembly parsing</li>
