@@ -74,8 +74,9 @@ across a large range of academic options</li>
 <p><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=arduino" width="48" height="48" alt="Arduino" title="Arduino"> </p>
 <ul>
 <li>3rd of 150 participants, solo entry</li>
-<li>Wireless robot with a custom multi-axis gripper, designed in CAD</li>
-<li>Real-time control pipeline and custom circuitry</li>
+<li>Designed custom circuitry for high-torque servo control and stable wireless communication</li>
+<li>Wrote a real-time Python control pipeline sending telemetry and actuation to Arduino firmware handling motors,
+sensors and signal decoding</li>
 </ul>
 </td>
 </tr>
