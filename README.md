@@ -30,7 +30,7 @@
 
 ## 🧭 &nbsp;About me
 
-> *"I practise every day, and I learn by building."*
+> 
 
 I'm a second-year Computer Science student at the **University of Manchester**. My favourite projects sit where software meets the physical world and the machine itself: a **CPU simulator** in Python, a **wireless Arduino robot**, a **university recommendation engine** and a **forensic matching system**. I'm aiming for a career in software engineering.
 
