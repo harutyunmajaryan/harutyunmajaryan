@@ -40,9 +40,6 @@ I’m a driven Computer Science student committed to continuous improvement acro
 
 <img src="https://streak-stats.demolab.com/?user=harutyunmajaryan&theme=tokyonight" alt="GitHub contributions and streak">
 
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=harutyunmajaryan&theme=tokyonight&include_all_commits=true">
 
 </div>
 
