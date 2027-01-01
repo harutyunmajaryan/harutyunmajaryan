@@ -38,7 +38,7 @@ I’m a driven Computer Science student committed to continuous improvement acro
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=harutyunmajaryan&theme=tokyonight" alt="GitHub contributions and streak">
+<img src="https://streak-stats.demolab.com/?user=harutyunmajaryan&theme=tokyonight&v=2" alt="GitHub contributions and streak">
 
 
 </div>
