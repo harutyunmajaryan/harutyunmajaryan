@@ -41,7 +41,7 @@ I’m a driven Computer Science student committed to continuous improvement acro
 <img src="https://streak-stats.demolab.com/?user=harutyunmajaryan&theme=tokyonight" width="80%" alt="GitHub Contribution Streak and Total Contributions">
 
 <!-- Daily contribution graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=harutyunmajaryan&theme=tokyo-night&area=true&hide_border=true" width="100%" alt="Daily GitHub Contribution Activity">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=harutyunmajaryan&theme=tokyo-night&area=true&hide_border=true&days=90" width="100%" alt="GitHub Contribution Activity - Last 90 Days">
 
 </div>
 
