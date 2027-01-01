@@ -37,11 +37,8 @@ I’m a driven Computer Science student committed to continuous improvement acro
 
 <div align="center">
 
-<!-- Overall GitHub statistics -->
-<img src="https://github-readme-stats.vercel.app/api?username=harutyunmajaryan&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" width="49%" alt="GitHub Statistics">
-
-<!-- Contribution streak -->
-<img src="https://streak-stats.demolab.com/?user=harutyunmajaryan&theme=tokyonight" width="49%" alt="GitHub Contribution Streak">
+<!-- Contribution streak and total contributions -->
+<img src="https://streak-stats.demolab.com/?user=harutyunmajaryan&theme=tokyonight" width="80%" alt="GitHub Contribution Streak and Total Contributions">
 
 <!-- Daily contribution graph -->
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=harutyunmajaryan&theme=tokyo-night&area=true&hide_border=true" width="100%" alt="Daily GitHub Contribution Activity">
@@ -137,4 +134,3 @@ Problem-solving · Analytical thinking · Communication · Teamwork · Leadershi
 ## 🌍 Languages
 
 Armenian (native) · English (fluent) · Russian (intermediate)
-
