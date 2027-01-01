@@ -42,7 +42,7 @@ I’m a driven Computer Science student committed to continuous improvement acro
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=harutyunmajaryan&show_icons=true&theme=tokyonight&include_all_commits=true">
+<img src="https://github-readme-stats.vercel.app/api?username=harutyunmajaryan&theme=tokyonight&include_all_commits=true">
 
 </div>
 
