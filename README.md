@@ -34,6 +34,18 @@ I’m a driven Computer Science student committed to continuous improvement acro
 
 </div>
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=harutyunmajaryan&theme=tokyonight" alt="GitHub contributions and streak">
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=harutyunmajaryan&show_icons=true&theme=tokyonight&include_all_commits=true" alt="GitHub stats">
+
+</div>
+
 ## 🚀 Featured projects
 
 <table>
